@@ -7,3 +7,4 @@
 |[QTime类](https://github.com/lengre/note/wiki/QTime%E7%B1%BB)
 |[主窗体基本元素](https://github.com/lengre/note/wiki/%E4%B8%BB%E7%AA%97%E4%BD%93%E5%9F%BA%E6%9C%AC%E5%85%83%E7%B4%A0)
 # 2021.01.15
+[菜单与工具栏的实现](https://github.com/lengre/note/wiki/%E8%8F%9C%E5%8D%95%E4%B8%8E%E5%B7%A5%E5%85%B7%E6%A0%8F%E7%9A%84%E5%AE%9E%E7%8E%B0)
