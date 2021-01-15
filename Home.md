@@ -9,3 +9,4 @@
 # 2021.01.15
 [菜单与工具栏的实现](https://github.com/lengre/note/wiki/%E8%8F%9C%E5%8D%95%E4%B8%8E%E5%B7%A5%E5%85%B7%E6%A0%8F%E7%9A%84%E5%AE%9E%E7%8E%B0)
 |[文本编辑功能](https://github.com/lengre/note/wiki/%E6%96%87%E6%9C%AC%E7%BC%96%E8%BE%91%E5%8A%9F%E8%83%BD)
+|[位置相关函数](https://github.com/lengre/note/wiki/%E4%BD%8D%E7%BD%AE%E7%9B%B8%E5%85%B3%E5%87%BD%E6%95%B0)
