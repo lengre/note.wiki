@@ -24,8 +24,8 @@ QGraphicsItem类的坐标系，若在调用QGraphicsItem类的paint()函数重�
 * QGraphicsView::mapToScene()  视图到场景
 * QGraphicsView::mapFromScene()  场景到视图
 * QGraphicsItem::mapFromScene()  场景到图元
-* QGraphicsItem::mapFromScene()
-* QGraphicsItem::mapFromScene()
-* QGraphicsItem::mapFromScene()
-* QGraphicsItem::mapFromScene()
-* QGraphicsItem::mapFromScene()
+* QGraphicsItem::mapToScene() 图元到场景
+* QGraphicsItem::mapToParent() 子图元到父图元 
+* QGraphicsItem::mapFromParent() 父图元到子图元
+* QGraphicsItem::mapToItem() 本图元到其他图元
+* QGraphicsItem::mapFromItem() 其他图元到本图元
